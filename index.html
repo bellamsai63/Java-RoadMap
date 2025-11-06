@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Complete Java Roadmap — Beginner to Advanced</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div>
+                <h1>Complete Java Roadmap</h1>
+                <p>A concise, ordered path from basics → advanced topics (every important topic included)</p>
+            </div>
+            <div class="badge">Study path • Beginner → Advanced</div>
+        </header>
+
+        <div class="grid">
+            <nav>
+                <h2>Contents</h2>
+                <div class="search">
+                    <input id="q" placeholder="Filter topics (type & Enter)" />
+                    <button onclick="filter()">Go</button>
+                </div>
+                <ul class="toc" id="toc">
+                    <li><a href="#stage1">Stage 1 — Java Basics</a></li>
+                    <li><a href="#stage2">Stage 2 — OOP</a></li>
+                    <li><a href="#stage3">Stage 3 — Core Essentials</a></li>
+                    <li><a href="#stage4">Stage 4 — Collections</a></li>
+                    <li><a href="#stage5">Stage 5 — Advanced Concepts</a></li>
+                    <li><a href="#stage6">Stage 6 — DB & Networking</a></li>
+                    <li><a href="#stage7">Stage 7 — Frameworks & Enterprise</a></li>
+                    <li><a href="#stage8">Stage 8 — Testing & Deployment</a></li>
+                    <li><a href="#stage9">Stage 9 — Patterns & Best Practices</a></li>
+                    <li><a href="#stage10">Stage 10 — Real Projects</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <!-- Stage 1 -->
+                <section id="stage1">
+                    <div class="badge">Stage 1</div>
+                    <h3>Java Basics (Foundation)</h3>
+                    <p>Goal: Understand core syntax and programming logic.</p>
+                    <ul>
+                        <li><strong>Introduction to Java:</strong> Java features, JVM/JRE/JDK differences, installation, program structure, compilation</li>
+                        <li><strong>Basic Syntax:</strong> Data types, variables, literals, type casting, operators, I/O (Scanner, System.out)</li>
+                        <li><strong>Control Flow:</strong> if/else/switch, for/while/do-while, break/continue/return</li>
+                        <li><strong>Arrays:</strong> single / multi-dimensional, iteration, Arrays utility</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 2 -->
+                <section id="stage2">
+                    <div class="badge">Stage 2</div>
+                    <h3>Object-Oriented Programming (OOP)</h3>
+                    <p>Goal: Master OOP concepts — the core of Java.</p>
+                    <ul>
+                        <li><strong>Classes & Objects:</strong> definition, methods, constructors, this, overloading</li>
+                        <li><strong>Access Modifiers:</strong> private, default, protected, public</li>
+                        <li><strong>Encapsulation:</strong> getters/setters, data hiding</li>
+                        <li><strong>Inheritance:</strong> extends, overriding, super, final, constructor chaining</li>
+                        <li><strong>Polymorphism:</strong> compile-time (overloading), runtime (overriding), dynamic dispatch</li>
+                        <li><strong>Abstraction:</strong> abstract classes, interfaces (default/static methods)</li>
+                        <li><strong>Composition & Aggregation</strong></li>
+                        <li><strong>Static & Instance members:</strong> static variables/methods/blocks</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 3 -->
+                <section id="stage3">
+                    <div class="badge">Stage 3</div>
+                    <h3>Core Java Essentials</h3>
+                    <p>Goal: Strengthen real-world fundamentals.</p>
+                    <ul>
+                        <li><strong>Packages:</strong> create/import packages, access control across packages</li>
+                        <li><strong>Wrapper Classes & Autoboxing</strong></li>
+                        <li><strong>Strings:</strong> String, StringBuilder, StringBuffer, immutability</li>
+                        <li><strong>Exception Handling:</strong> try/catch/finally, throw/throws, checked vs unchecked, custom exceptions</li>
+                        <li><strong>Inner Classes:</strong> member, static nested, local, anonymous</li>
+                        <li><strong>Enums:</strong> constants, constructors, methods</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 4 -->
+                <section id="stage4">
+                    <div class="badge">Stage 4</div>
+                    <h3>Collections Framework</h3>
+                    <p>Goal: Work with dynamic data structures efficiently.</p>
+                    <ul>
+                        <li><strong>Overview:</strong> Collection hierarchy</li>
+                        <li><strong>Interfaces:</strong> Collection, List, Set, Queue, Map</li>
+                        <li><strong>Implementations:</strong> ArrayList, LinkedList, HashSet, LinkedHashSet, TreeSet, HashMap, LinkedHashMap, TreeMap, PriorityQueue, Deque</li>
+                        <li><strong>Utility classes:</strong> Collections, Arrays</li>
+                        <li><strong>Iterators:</strong> Iterator, ListIterator, for-each, Stream iteration</li>
+                        <li><strong>Comparable vs Comparator</strong></li>
+                    </ul>
+                </section>
+
+                <!-- Stage 5 -->
+                <section id="stage5">
+                    <div class="badge">Stage 5</div>
+                    <h3>Advanced Java Concepts</h3>
+                    <p>Goal: Deepen understanding & build scalable applications.</p>
+                    <ul>
+                        <li><strong>Generics:</strong> type parameters, bounded types, wildcards</li>
+                        <li><strong>Java I/O:</strong> File, FileReader, BufferedReader, FileWriter, streams, serialization</li>
+                        <li><strong>Multithreading & Concurrency:</strong> thread lifecycle, Thread/Runnable, sleep/join/yield, synchronization, wait/notify, Executor framework, volatile, Atomic classes, deadlock and race conditions</li>
+                        <li><strong>Memory Management:</strong> Stack vs Heap, garbage collection, reference types (Weak/Soft/Phantom)</li>
+                        <li><strong>Lambda & Functional:</strong> lambdas, functional interfaces, predicates/consumers/suppliers, method refs, Streams API, Optional</li>
+                        <li><strong>Annotations:</strong> built-in, custom, meta-annotations</li>
+                        <li><strong>Date & Time API:</strong> LocalDate/LocalTime/LocalDateTime, Period, Duration</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 6 -->
+                <section id="stage6">
+                    <div class="badge">Stage 6</div>
+                    <h3>Java Database & Networking</h3>
+                    <p>Goal: Connect Java with external systems.</p>
+                    <ul>
+                        <li><strong>JDBC:</strong> drivers, connections, CRUD, PreparedStatement, CallableStatement, transactions</li>
+                        <li><strong>Networking:</strong> InetAddress, Socket, ServerSocket, DatagramSocket, client-server communication</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 7 -->
+                <section id="stage7">
+                    <div class="badge">Stage 7</div>
+                    <h3>Java EE / Framework Level</h3>
+                    <p>Goal: Move into enterprise and web development.</p>
+                    <ul>
+                        <li><strong>Servlets & JSP:</strong> servlet lifecycle, session tracking, JSP directives</li>
+                        <li><strong>Spring Framework (Core + Boot):</strong> DI/IoC, annotations, Spring Boot setup, REST controllers, JPA/Hibernate, application configuration</li>
+                        <li><strong>Build Tools:</strong> Maven, Gradle basics</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 8 -->
+                <section id="stage8">
+                    <div class="badge">Stage 8</div>
+                    <h3>Testing & Deployment</h3>
+                    <p>Goal: Build, test, and deploy like a pro.</p>
+                    <ul>
+                        <li><strong>Unit Testing:</strong> JUnit, TestNG, Mockito</li>
+                        <li><strong>Logging:</strong> SLF4J, Log4j</li>
+                        <li><strong>Version Control:</strong> Git, GitHub basics</li>
+                        <li><strong>Deployment:</strong> WAR/JAR packaging, Tomcat, Spring Boot deployment</li>
+                    </ul>
+                </section>
+
+                <!-- Stage 9 -->
+                <section id="stage9">
+                    <div class="badge">Stage 9</div>
+                    <h3>Design Patterns & Best Practices</h3>
+                    <p>Goal: Write clean, scalable, and maintainable code.</p>
+                    <ul>
+                        <li><strong>Design Patterns:</strong> Singleton, Factory, Builder, Prototype, Adapter, Observer, Strategy, MVC</li>
+                        <li><strong>SOLID Principles</strong></li>
+                        <li><strong>Clean Code & Refactoring</strong></li>
+                    </ul>
+                </section>
+
+                <!-- Stage 10 -->
+                <section id="stage10">
+                    <div class="badge">Stage 10</div>
+                    <h3>Real-World Development</h3>
+                    <p>Goal: Apply everything in projects.</p>
+                    <ul>
+                        <li>Build full-stack projects using Spring Boot + React (REST APIs, JWT auth, database CRUD)</li>
+                        <li>Create portfolio-worthy projects and deployment pipelines</li>
+                    </ul>
+
+                    <div style="margin-top:12px" class="note">
+                        Tip: Use this page as a checklist. Tackle one stage at a time and build small projects after finishing each stage.
+                    </div>
+                </section>
+
+                <footer>Made with ❤️ — Your complete Java roadmap</footer>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        function filter() {
+            const q = document.getElementById('q').value.trim().toLowerCase();
+            const toc = document.getElementById('toc');
+            if (!q) {
+                Array.from(toc.querySelectorAll('a')).forEach(a => a.style.display = 'block');
+                return;
+            }
+            Array.from(toc.querySelectorAll('a')).forEach(a => {
+                const txt = a.textContent.toLowerCase();
+                a.style.display = txt.includes(q) ? 'block' : 'none';
+            });
+        }
+    </script>
+</body>
+
+</html>
